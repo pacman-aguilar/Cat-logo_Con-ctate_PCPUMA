@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC PUMA - Catálogo de Eventos</title>
+
+    <!-- 1. IMPORTACIÓN DE FUENTES (Inter y Montserrat) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- 2. MOTOR DE TAILWIND CSS DESDE LA NUBE (LA SOLUCIÓN DEFINITIVA) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- 3. CONFIGURACIÓN DE TU IDENTIDAD INSTITUCIONAL -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              pumaPrimary: "#002B5C", // Azul institucional
+              pumaSecondary: "#D59F0F", // Dorado institucional
+              pumaTertiary: "#0055A6", // Azul claro de acento
+              pumaBackground: "#F4F6F8", // Fondo gris claro
+              pumaNeutral: "#4A5568", // Textos grises
+            },
+            fontFamily: {
+              heading: ["Montserrat", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-pumaBackground text-pumaNeutral m-0 antialiased font-body">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
